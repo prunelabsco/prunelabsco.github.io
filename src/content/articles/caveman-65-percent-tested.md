@@ -7,7 +7,7 @@ category: Tested
 
 - Repo: [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman)
 
-The repo description says 65% fewer tokens. Its own README says 3%, on top of just asking for short answers.
+The repo description said 65% fewer tokens (checked 21 Oct). Its own README says 3%, on top of just asking for short answers.
 
 ## My test
 
